@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styl.css">
+</head>
+
+<body>
+
+    <main>
+        <section id="forme">
+            <div class="container bg-info rounded-2 p-2 my-2">
+                <h1 class="text-center">CRYD SYSTEM</h1>
+                <div class="form-floating mb-3">
+                    <input type="text" class="form-control" id="productName" placeholder="" onkeyup="validateName()" />
+                    <label for="ProductName">ProductName</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="number" class="form-control" id="ProductPrice" placeholder="" />
+                    <label for="ProductPrice">ProductPrice</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input list="list" type="text" class="form-control" id="ProductCatogery" placeholder="" />
+                    <label for="ProductCatogery">ProductCatogery</label>
+                    <datalist id="list">
+
+                        <option value="tv" />
+                        <option value="mobile" />
+                        <option value="screens" />
+                        <option value="electronic" />
+                    </datalist>
+                </div>
+                <div class="form-floating mb-3">
+                    <textarea style="height: 100px;" name="producDescription" class="form-control"
+                        id="producDescription" placeholder=""></textarea>
+                    <label for="producDescription">producDescription</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="file" class="form-control" id="ProductImage" placeholder="" />
+                    <label for="ProductImage">ProductImage</label>
+                </div>
+
+                <div>
+                    <button id="btnAdd" class="btn btn-primary btn-sm" onclick="addProduct()">Add Product</button>
+                    <button id="btnUpdate" class="btn btn-warning btn-sm d-none " onclick="UpdateProduct()">Update
+                        Product</button>
+                </div>
+            </div>
+
+        </section>
+        <!--end form-->
+        <section id="gallery" class="my-3">
+            <div class="container-fluid">
+                <input id="searchInput" type="search" class="form-control w-50 mx-auto " placeholder="Search By Name"
+                    oninput="disblayProduct()" />
+
+                <div id="product" class=" row   row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5  my-4 g-4 border">
+                    <img src="images/about.jpg" alt="">
+
+                </div>
+            </div>
+
+
+        </section>
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src=" css/bootstrap.bundle.min.js">
+    </script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
